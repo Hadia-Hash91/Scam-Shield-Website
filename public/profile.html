@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Profile</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@500;600&amp;family=Noto+Sans+Arabic:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "inverse-surface": "#313030",
+                  "risk-low": "#10B981",
+                  "on-error-container": "#93000a",
+                  "inverse-primary": "#c6c6c9",
+                  "on-surface": "#1c1b1b",
+                  "surface-container-lowest": "#ffffff",
+                  "secondary-container": "#dce0e4",
+                  "on-error": "#ffffff",
+                  "background": "#fcf8f8",
+                  "surface-dim": "#ddd9d9",
+                  "surface-bright": "#fcf8f8",
+                  "on-secondary-container": "#5e6367",
+                  "on-primary-fixed": "#1a1c1e",
+                  "tertiary-fixed-dim": "#cfc5be",
+                  "surface-tint": "#5d5e61",
+                  "on-primary-container": "#838486",
+                  "primary-fixed": "#e2e2e5",
+                  "risk-suspicious": "#F59E0B",
+                  "surface-container-highest": "#e5e2e1",
+                  "tertiary-fixed": "#ebe0da",
+                  "on-background": "#1c1b1b",
+                  "on-surface-variant": "#44474a",
+                  "risk-high": "#EF4444",
+                  "surface": "#fcf8f8",
+                  "tertiary": "#010100",
+                  "on-tertiary-container": "#8b837d",
+                  "primary-container": "#1a1c1e",
+                  "surface-container-high": "#ebe7e7",
+                  "error-container": "#ffdad6",
+                  "outline": "#75777a",
+                  "on-secondary": "#ffffff",
+                  "inverse-on-surface": "#f4f0ef",
+                  "on-primary-fixed-variant": "#454749",
+                  "primary-fixed-dim": "#c6c6c9",
+                  "outline-variant": "#c5c6ca",
+                  "secondary": "#5a5f62",
+                  "primary": "#000101",
+                  "error": "#ba1a1a",
+                  "on-tertiary": "#ffffff",
+                  "surface-container-low": "#f6f3f2",
+                  "on-secondary-fixed": "#171c1f",
+                  "secondary-fixed": "#dfe3e7",
+                  "on-tertiary-fixed-variant": "#4c4641",
+                  "surface-variant": "#e5e2e1",
+                  "surface-container": "#f1eded",
+                  "on-tertiary-fixed": "#201b17",
+                  "secondary-fixed-dim": "#c3c7cb",
+                  "on-secondary-fixed-variant": "#43474b",
+                  "on-primary": "#ffffff",
+                  "tertiary-container": "#201b17",
+                  "risk-critical": "#991B1B",
+                  "surface-accent": "#FFD29D"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"
+          },
+          "spacing": {
+                  "touch-target": "48px", "base": "8px", "stack-md": "24px", "stack-lg": "40px",
+                  "container-margin": "20px", "stack-sm": "12px", "gutter": "16px"
+          },
+          "fontFamily": {
+                  "display-lg": ["Plus Jakarta Sans"], "urdu-body": ["Noto Sans Arabic"],
+                  "display-lg-mobile": ["Plus Jakarta Sans"], "body-lg": ["Be Vietnam Pro"],
+                  "body-md": ["Be Vietnam Pro"], "headline-md": ["Plus Jakarta Sans"],
+                  "label-bold": ["IBM Plex Sans"]
+          },
+          "fontSize": {
+                  "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                  "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                  "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                  "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                  "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                  "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                  "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body { font-family: 'Be Vietnam Pro', sans-serif; }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-x-hidden">
+<header class="sticky top-0 z-40 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center w-full px-container-margin py-3 max-w-3xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">security</span>
+<h1 class="text-headline-md font-headline-md font-bold text-primary tracking-tight">ScamShield PK</h1>
+</div>
+<button class="lang-toggle text-label-bold font-label-bold text-primary hover:opacity-80 transition-opacity" data-i18n-lang>اردو</button>
+</div>
+</header>
+<main class="flex-grow w-full max-w-3xl mx-auto px-container-margin py-stack-lg flex flex-col gap-stack-lg">
+<!-- Back -->
+<div>
+<button onclick="location.href='home.html'" class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors py-2 text-label-bold font-label-bold">
+<span class="material-symbols-outlined">arrow_back</span>
+<span data-i18n="back_to_home">Back to Home</span>
+</button>
+</div>
+<!-- Profile Card -->
+<section class="bg-surface-container-lowest rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-outline-variant/30 p-stack-lg flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-primary text-on-primary flex items-center justify-center text-4xl font-headline-md shadow-md mb-stack-sm" id="avatar">?</div>
+<h2 class="text-display-lg-mobile font-display-lg-mobile text-primary" id="user-name" data-user-name>...</h2>
+<p class="text-body-md text-on-surface-variant mt-1" id="user-email">...</p>
+<div class="flex items-center gap-2 mt-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span data-i18n="member_since">Member since</span>
+<span id="user-since">...</span>
+</div>
+<!-- Logout -->
+<button onclick="handleLogout()" class="mt-stack-md w-full max-w-xs h-touch-target rounded-lg border-2 border-error text-error font-label-bold text-label-bold hover:bg-error-container/40 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">logout</span>
+<span data-i18n="logout_btn">Log Out</span>
+</button>
+</section>
+<!-- Quick Actions -->
+<section class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<button onclick="location.href='checker.html'" class="bg-primary text-on-primary rounded-2xl p-6 flex items-center gap-3 hover:opacity-90 transition-opacity active:scale-[0.98] text-left shadow-md">
+<span class="material-symbols-outlined text-[32px]">verified_user</span>
+<div>
+<div class="text-label-bold font-label-bold" data-i18n="home_check_btn">Check Something</div>
+<div class="text-sm text-on-primary/70 mt-1" data-i18n="profile_check_sub">Scan a number, message or link.</div>
+</div>
+</button>
+<button onclick="location.href='report.html'" class="bg-surface-container rounded-2xl p-6 flex items-center gap-3 hover:bg-surface-container-high transition-colors active:scale-[0.98] text-left border border-outline-variant/30">
+<span class="material-symbols-outlined text-[32px] text-primary">report</span>
+<div>
+<div class="text-label-bold font-label-bold text-primary" data-i18n="home_report_btn">Report a Scam</div>
+<div class="text-sm text-on-surface-variant mt-1" data-i18n="profile_report_sub">Help others by reporting a scam.</div>
+</div>
+</button>
+</section>
+</main>
+<footer class="py-stack-md text-center text-sm text-on-surface-variant px-container-margin">
+<span data-i18n="profile_footer">Keeping Pakistan safe from scams, one check at a time.</span>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+function formatDate(iso) {
+  if (!iso) return '—';
+  try {
+    var d = new Date(iso);
+    return d.toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
+  } catch (e) {
+    return iso;
+  }
+}
+
+function renderProfile(user) {
+  var name = user.fullName || user.email || 'Member';
+  document.getElementById('avatar').textContent = initialsOf(name);
+  document.getElementById('user-name').textContent = name;
+  document.getElementById('user-email').textContent = user.email || '';
+  document.getElementById('user-since').textContent = formatDate(user.createdAt);
+}
+
+async function handleLogout() {
+  logout();
+  window.location.href = 'login.html';
+}
+
+window.addEventListener('DOMContentLoaded', async function () {
+  var user = requireAuth();
+  if (!user) return;
+  renderProfile(user);
+  try {
+    var data = await api('/api/auth/me?id=' + encodeURIComponent(user.id));
+    if (data.success && data.user) {
+      setUser(data.user);
+      renderProfile(data.user);
+    }
+  } catch (e) {
+    // Stored session is stale or server unreachable; keep showing cached data.
+    if (e.status === 404) {
+      logout();
+      window.location.href = 'login.html';
+    }
+  }
+});
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+{
+  "name": "scamshield-pk",
+  "version": "1.0.0",
+  "description": "ScamShield PK - scam checker and reporting app for Pakistan (English + Urdu)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.2.0"
+  }
+}

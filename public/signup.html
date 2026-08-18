@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Sign Up</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@500;600&amp;family=Noto+Sans+Arabic:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "inverse-surface": "#313030",
+                  "risk-low": "#10B981",
+                  "on-error-container": "#93000a",
+                  "inverse-primary": "#c6c6c9",
+                  "on-surface": "#1c1b1b",
+                  "surface-container-lowest": "#ffffff",
+                  "secondary-container": "#dce0e4",
+                  "on-error": "#ffffff",
+                  "background": "#fcf8f8",
+                  "surface-dim": "#ddd9d9",
+                  "surface-bright": "#fcf8f8",
+                  "on-secondary-container": "#5e6367",
+                  "on-primary-fixed": "#1a1c1e",
+                  "tertiary-fixed-dim": "#cfc5be",
+                  "surface-tint": "#5d5e61",
+                  "on-primary-container": "#838486",
+                  "primary-fixed": "#e2e2e5",
+                  "risk-suspicious": "#F59E0B",
+                  "surface-container-highest": "#e5e2e1",
+                  "tertiary-fixed": "#ebe0da",
+                  "on-background": "#1c1b1b",
+                  "on-surface-variant": "#44474a",
+                  "risk-high": "#EF4444",
+                  "surface": "#fcf8f8",
+                  "tertiary": "#010100",
+                  "on-tertiary-container": "#8b837d",
+                  "primary-container": "#1a1c1e",
+                  "surface-container-high": "#ebe7e7",
+                  "error-container": "#ffdad6",
+                  "outline": "#75777a",
+                  "on-secondary": "#ffffff",
+                  "inverse-on-surface": "#f4f0ef",
+                  "on-primary-fixed-variant": "#454749",
+                  "primary-fixed-dim": "#c6c6c9",
+                  "outline-variant": "#c5c6ca",
+                  "secondary": "#5a5f62",
+                  "primary": "#000101",
+                  "error": "#ba1a1a",
+                  "on-tertiary": "#ffffff",
+                  "surface-container-low": "#f6f3f2",
+                  "on-secondary-fixed": "#171c1f",
+                  "secondary-fixed": "#dfe3e7",
+                  "on-tertiary-fixed-variant": "#4c4641",
+                  "surface-variant": "#e5e2e1",
+                  "surface-container": "#f1eded",
+                  "on-tertiary-fixed": "#201b17",
+                  "secondary-fixed-dim": "#c3c7cb",
+                  "on-secondary-fixed-variant": "#43474b",
+                  "on-primary": "#ffffff",
+                  "tertiary-container": "#201b17",
+                  "risk-critical": "#991B1B",
+                  "surface-accent": "#FFD29D"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "container-margin": "20px",
+                  "touch-target": "48px",
+                  "stack-md": "24px",
+                  "gutter": "16px",
+                  "base": "8px",
+                  "stack-sm": "12px",
+                  "stack-lg": "40px"
+          },
+          "fontFamily": {
+                  "display-lg": ["Plus Jakarta Sans"],
+                  "urdu-body": ["Noto Sans Arabic"],
+                  "display-lg-mobile": ["Plus Jakarta Sans"],
+                  "body-lg": ["Be Vietnam Pro"],
+                  "body-md": ["Be Vietnam Pro"],
+                  "headline-md": ["Plus Jakarta Sans"],
+                  "label-bold": ["IBM Plex Sans"]
+          },
+          "fontSize": {
+                  "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                  "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                  "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                  "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                  "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                  "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                  "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col justify-center items-center p-container-margin md:p-8 relative overflow-hidden">
+<!-- Ambient Background Decor -->
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+<div class="absolute -top-32 -left-32 w-96 h-96 bg-surface-accent rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+<div class="absolute bottom-0 right-0 w-80 h-80 bg-secondary-fixed-dim rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+</div>
+<button class="lang-toggle absolute top-4 end-4 z-20 px-4 py-2 rounded-full border border-outline-variant text-primary font-label-bold text-label-bold hover:bg-surface-container transition-colors" data-i18n-lang>اردو</button>
+<main class="w-full max-w-md z-10 relative">
+<!-- Branding Header -->
+<div class="text-center mb-stack-lg">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-container text-on-primary mb-stack-sm shadow-sm">
+<span class="material-symbols-outlined text-4xl" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary tracking-tight">ScamShield PK</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2" data-i18n="signup_join">Join the Community</p>
+</div>
+<!-- Registration Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-lg p-6 md:p-8 border border-surface-variant/50 relative backdrop-blur-md">
+<div class="hidden bg-error-container text-on-error-container text-body-md font-body-md rounded-lg px-4 py-3 mb-stack-sm" id="signup-error"></div>
+<form class="flex flex-col gap-stack-md" onsubmit="signupUser(event)">
+<!-- Full Name Field -->
+<div class="flex flex-col gap-base">
+<label class="font-label-bold text-label-bold text-on-surface" for="fullName" data-i18n="signup_full_name">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="person">person</span>
+<input class="w-full pl-12 pr-4 h-[56px] bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder:text-outline-variant transition-colors outline-none" id="fullName" data-i18n-placeholder="signup_full_name_placeholder" placeholder="e.g. Ali Khan" required="" type="text" autocomplete="name"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="flex flex-col gap-base">
+<label class="font-label-bold text-label-bold text-on-surface" for="email" data-i18n="signup_email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="mail">mail</span>
+<input class="w-full pl-12 pr-4 h-[56px] bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder:text-outline-variant transition-colors outline-none" id="email" data-i18n-placeholder="signup_email_placeholder" placeholder="ali@example.com" required="" type="email" autocomplete="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-base">
+<label class="font-label-bold text-label-bold text-on-surface" for="password" data-i18n="signup_password">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="lock">lock</span>
+<input class="w-full pl-12 pr-12 h-[56px] bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary text-on-surface placeholder:text-outline-variant transition-colors outline-none" id="password" data-i18n-placeholder="signup_password_placeholder" placeholder="••••••••" required="" type="password" autocomplete="new-password"/>
+<button aria-label="Toggle password visibility" class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors focus:outline-none" onclick="togglePassword('password', this)" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+<p class="text-sm text-outline mt-1" data-i18n="signup_password_hint">Must be at least 8 characters.</p>
+</div>
+<!-- Submit Button -->
+<button class="w-full h-[56px] bg-primary text-on-primary font-label-bold text-label-bold rounded-lg hover:bg-inverse-surface active:scale-[0.98] transition-all flex items-center justify-center gap-2 mt-2 shadow-sm" id="signup-btn" type="submit">
+<span data-i18n="signup_btn">Create Account</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-4 my-6">
+<div class="h-px bg-outline-variant flex-1"></div>
+<span class="text-sm text-outline-variant font-label-bold" data-i18n="signup_or">OR</span>
+<div class="h-px bg-outline-variant flex-1"></div>
+</div>
+<!-- OAuth Button -->
+<button class="w-full h-[56px] bg-surface text-on-surface border border-outline-variant rounded-lg hover:bg-surface-variant/50 active:scale-[0.98] transition-all flex items-center justify-center gap-3 font-label-bold text-label-bold" onclick="showAuthNotice('google_soon')" type="button">
+<svg class="w-5 h-5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span data-i18n="signup_google">Sign up with Google</span>
+      </button>
+</div>
+<!-- Login Link -->
+<div class="text-center mt-stack-md">
+<p class="text-on-surface-variant">
+<span data-i18n="signup_have_account">Already have an account?</span>
+        <a class="font-label-bold text-label-bold text-primary hover:underline underline-offset-4 decoration-primary/50 transition-all" href="login.html" data-i18n="signup_login">Login</a>
+</p>
+</div>
+</main>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+function togglePassword(id, btn) {
+  var input = document.getElementById(id);
+  var icon = btn ? btn.querySelector('.material-symbols-outlined') : null;
+  if (input.type === 'password') {
+    input.type = 'text';
+    if (icon) icon.textContent = 'visibility_off';
+  } else {
+    input.type = 'password';
+    if (icon) icon.textContent = 'visibility';
+  }
+}
+
+function showAuthNotice(key) {
+  var errorBox = document.getElementById('signup-error');
+  errorBox.textContent = I18n.t(key);
+  errorBox.classList.remove('hidden');
+}
+
+async function signupUser(event) {
+  event.preventDefault();
+  var errorBox = document.getElementById('signup-error');
+  var btn = document.getElementById('signup-btn');
+  var originalLabel = btn.innerHTML;
+  errorBox.classList.add('hidden');
+
+  var fullName = document.getElementById('fullName').value.trim();
+  var email = document.getElementById('email').value.trim();
+  var password = document.getElementById('password').value;
+
+  if (!fullName || !email || !password) {
+    errorBox.textContent = I18n.t('signup_error_required');
+    errorBox.classList.remove('hidden');
+    return;
+  }
+  if (!/^\S+@\S+\.\S+$/.test(email)) {
+    errorBox.textContent = I18n.t('signup_error_invalid');
+    errorBox.classList.remove('hidden');
+    return;
+  }
+  if (password.length < 8) {
+    errorBox.textContent = I18n.t('signup_error_short');
+    errorBox.classList.remove('hidden');
+    return;
+  }
+
+  btn.disabled = true;
+  btn.innerHTML = '<span>' + I18n.t('signing_up') + '</span><span class="material-symbols-outlined">arrow_forward</span>';
+  try {
+    var data = await api('/api/auth/signup', { method: 'POST', body: { fullName: fullName, email: email, password: password } });
+    setUser(data.user);
+    window.location.href = 'home.html';
+  } catch (err) {
+    errorBox.textContent = err.message || I18n.t('general_error');
+    errorBox.classList.remove('hidden');
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = originalLabel;
+  }
+}
+</script>
+</body></html>

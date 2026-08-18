@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Home</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@600&amp;family=Noto+Sans+Arabic:wght@400&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-container": "#8b837d",
+                        "risk-low": "#10B981",
+                        "outline-variant": "#c5c6ca",
+                        "surface-container": "#f1eded",
+                        "on-error-container": "#93000a",
+                        "surface": "#fcf8f8",
+                        "primary": "#000101",
+                        "primary-container": "#1a1c1e",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dfe3e7",
+                        "on-surface-variant": "#44474a",
+                        "error": "#ba1a1a",
+                        "risk-suspicious": "#F59E0B",
+                        "secondary-container": "#dce0e4",
+                        "surface-tint": "#5d5e61",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#cfc5be",
+                        "on-primary-fixed-variant": "#454749",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "on-tertiary-fixed": "#201b17",
+                        "risk-critical": "#991B1B",
+                        "surface-bright": "#fcf8f8",
+                        "primary-fixed": "#e2e2e5",
+                        "on-surface": "#1c1b1b",
+                        "inverse-on-surface": "#f4f0ef",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#ebe7e7",
+                        "on-primary-fixed": "#1a1c1e",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "tertiary-fixed": "#ebe0da",
+                        "background": "#fcf8f8",
+                        "on-secondary-fixed": "#171c1f",
+                        "outline": "#75777a",
+                        "tertiary": "#010100",
+                        "risk-high": "#EF4444",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#43474b",
+                        "secondary": "#5a5f62",
+                        "secondary-fixed-dim": "#c3c7cb",
+                        "on-primary-container": "#838486",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#5e6367",
+                        "inverse-primary": "#c6c6c9",
+                        "tertiary-container": "#201b17",
+                        "primary-fixed-dim": "#c6c6c9",
+                        "surface-accent": "#FFD29D"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "stack-lg": "40px",
+                        "container-margin": "20px",
+                        "stack-sm": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans"],
+                        "urdu-body": ["Noto Sans Arabic"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    },
+                    "boxShadow": {
+                        "soft-elevation": "0 20px 40px -10px rgba(0, 1, 1, 0.04)"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #fcf8f8; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .blob-bg {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 250px;
+            background: #000101;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            z-index: -1;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface font-body-md antialiased pb-24 relative overflow-x-hidden">
+<!-- Background Decoration -->
+<div class="blob-bg"></div>
+<!-- TopAppBar -->
+<header class="docked full-width top-0 bg-surface/80 backdrop-blur-md flex justify-between items-center w-full px-container-margin py-3 z-40 sticky">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary font-bold">security</span>
+<span class="text-headline-md font-headline-md font-bold text-primary tracking-tight">ScamShield PK</span>
+</div>
+<div class="flex items-center gap-3">
+<a href="profile.html" data-user-link class="hidden items-center gap-2 hover:opacity-80 transition-opacity">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-bold font-label-bold" data-user-initials>?</span>
+<span class="text-label-bold font-label-bold text-primary hidden sm:inline max-w-[140px] truncate" data-user-name>User</span>
+</a>
+<a href="login.html" data-anon-hidden class="text-label-bold font-label-bold text-primary hover:opacity-80 transition-opacity" data-i18n="login_btn">Login</a>
+<button class="lang-toggle text-label-bold font-label-bold text-primary hover:opacity-80 transition-opacity" data-i18n-lang>
+            اردو
+        </button>
+</div>
+</header>
+<main class="px-container-margin pt-stack-sm max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-stack-lg text-center mt-4">
+<h1 class="text-display-lg-mobile md:text-display-lg text-on-error mb-stack-sm">
+<span data-i18n="home_hero_title1">Think it's a scam?</span><br/><span data-i18n="home_hero_title2">Check before you trust.</span>
+            </h1>
+<p class="text-body-lg text-secondary-container/90 max-w-2xl mx-auto mb-stack-md" data-i18n="home_hero_subtitle">
+                Instantly analyze suspicious calls, messages, links, and screenshots to stay safe.
+            </p>
+<div class="flex flex-col sm:flex-row gap-gutter justify-center items-center">
+<button onclick="location.href='checker.html'" class="bg-surface-accent text-primary text-label-bold font-label-bold rounded-xl h-[56px] px-8 w-full sm:w-auto flex items-center justify-center gap-2 shadow-soft-elevation hover:opacity-90 transition-opacity active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span data-i18n="home_check_btn">Check Something</span>
+                </button>
+<button onclick="location.href='report.html'" class="bg-transparent text-on-error border-2 border-on-error/30 text-label-bold font-label-bold rounded-xl h-[56px] px-8 w-full sm:w-auto flex items-center justify-center gap-2 hover:bg-on-error/10 transition-colors active:scale-95">
+<span class="material-symbols-outlined">report</span>
+<span data-i18n="home_report_btn">Report a Scam</span>
+                </button>
+</div>
+</section>
+<!-- Input Selection Grid (Bento Style) -->
+<section class="mb-stack-lg mt-stack-lg">
+<h2 class="text-headline-md font-headline-md mb-stack-sm text-primary" data-i18n="home_what_check">What do you want to check?</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Phone Card -->
+<button onclick="location.href='checker.html?tab=phone'" class="bg-surface-container rounded-3xl p-6 flex flex-col items-center justify-center gap-3 shadow-soft-elevation hover:bg-surface-container-high transition-colors group">
+<div class="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">call</span>
+</div>
+<span class="text-label-bold font-label-bold text-primary" data-i18n="check_phone">Phone Number</span>
+</button>
+<!-- Message Card -->
+<button onclick="location.href='checker.html?tab=message'" class="bg-surface-container rounded-3xl p-6 flex flex-col items-center justify-center gap-3 shadow-soft-elevation hover:bg-surface-container-high transition-colors group">
+<div class="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">chat</span>
+</div>
+<span class="text-label-bold font-label-bold text-primary" data-i18n="check_message">SMS / Message</span>
+</button>
+<!-- Screenshot Card -->
+<button onclick="location.href='checker.html?tab=screenshot'" class="bg-surface-container rounded-3xl p-6 flex flex-col items-center justify-center gap-3 shadow-soft-elevation hover:bg-surface-container-high transition-colors group">
+<div class="w-16 h-16 rounded-full bg-surface-accent/20 flex items-center justify-center group-hover:bg-surface-accent/40 transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">image</span>
+</div>
+<span class="text-label-bold font-label-bold text-primary" data-i18n="check_screenshot">Screenshot</span>
+</button>
+<!-- Link Card -->
+<button onclick="location.href='checker.html?tab=url'" class="bg-surface-container rounded-3xl p-6 flex flex-col items-center justify-center gap-3 shadow-soft-elevation hover:bg-surface-container-high transition-colors group">
+<div class="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">link</span>
+</div>
+<span class="text-label-bold font-label-bold text-primary" data-i18n="check_link">Website Link</span>
+</button>
+</div>
+</section>
+<!-- Common Scams Horizontal Scroll -->
+<section class="mb-stack-lg">
+<div class="flex justify-between items-center mb-stack-sm">
+<h2 class="text-headline-md font-headline-md text-primary" data-i18n="common_scams">Common Scams</h2>
+<button onclick="location.href='checker.html'" class="text-label-bold font-label-bold text-primary flex items-center gap-1 hover:underline" data-i18n="view_all">
+                    View All <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-4 -mx-container-margin px-container-margin">
+<div class="flex-shrink-0 bg-surface rounded-2xl p-4 flex items-center gap-3 border border-outline-variant/30 shadow-sm w-48">
+<div class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<span class="text-label-bold font-label-bold" data-i18n="scam_bank_fraud">Bank Fraud</span>
+</div>
+<div class="flex-shrink-0 bg-surface rounded-2xl p-4 flex items-center gap-3 border border-outline-variant/30 shadow-sm w-48">
+<div class="w-10 h-10 rounded-full bg-surface-accent/30 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">password</span>
+</div>
+<span class="text-label-bold font-label-bold" data-i18n="scam_otp_theft">OTP Theft</span>
+</div>
+<div class="flex-shrink-0 bg-surface rounded-2xl p-4 flex items-center gap-3 border border-outline-variant/30 shadow-sm w-48">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">work</span>
+</div>
+<span class="text-label-bold font-label-bold" data-i18n="scam_fake_jobs">Fake Jobs</span>
+</div>
+<div class="flex-shrink-0 bg-surface rounded-2xl p-4 flex items-center gap-3 border border-outline-variant/30 shadow-sm w-48">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">card_giftcard</span>
+</div>
+<span class="text-label-bold font-label-bold" data-i18n="scam_lottery">Lottery Scam</span>
+</div>
+</div>
+</section>
+<!-- Scam Trends Card -->
+<section class="mb-stack-lg">
+<div class="bg-primary text-on-primary rounded-3xl p-6 shadow-soft-elevation flex flex-col sm:flex-row items-center justify-between gap-4 relative overflow-hidden">
+<!-- Abstract decorative element -->
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-surface-accent/20 rounded-full blur-3xl"></div>
+<div class="z-10 flex-1">
+<h3 class="text-headline-md font-headline-md mb-1" data-i18n="today_pulse">Today's Pulse</h3>
+<p class="text-body-md text-surface-variant/80" data-i18n="today_pulse_sub">Stay updated on what others are reporting.</p>
+</div>
+<div class="z-10 flex items-center gap-4 bg-primary-container px-6 py-4 rounded-2xl">
+<div class="flex flex-col">
+<span class="text-display-lg-mobile font-display-lg-mobile text-surface-accent" id="reports-today">500+</span>
+<span class="text-label-bold font-label-bold text-surface-variant" data-i18n="reports_today">Reports Today</span>
+</div>
+<div class="w-px h-12 bg-outline/30 mx-2"></div>
+<span class="material-symbols-outlined text-4xl text-risk-suspicious">trending_up</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-3xl border-t border-outline-variant bg-surface/90 backdrop-blur-lg shadow-lg">
+<ul class="flex justify-around items-center px-4 pb-4 pt-2">
+<li>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1 hover:bg-surface-variant/50 transition-all duration-200 active:scale-90" href="home.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-bold font-label-bold mt-1 text-[10px]" data-i18n="nav_home">Home</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 transition-all duration-200 active:scale-90 rounded-full" href="checker.html">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="text-label-bold font-label-bold mt-1 text-[10px]" data-i18n="nav_checker">Checker</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 transition-all duration-200 active:scale-90 rounded-full" href="checker.html">
+<span class="material-symbols-outlined">school</span>
+<span class="text-label-bold font-label-bold mt-1 text-[10px]" data-i18n="nav_education">Education</span>
+</a>
+</li>
+<li>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 transition-all duration-200 active:scale-90 rounded-full" href="profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-bold font-label-bold mt-1 text-[10px]" data-i18n="nav_profile">Profile</span>
+</a>
+</ul>
+</nav>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex fixed bottom-8 left-1/2 -translate-x-1/2 z-50 bg-surface border border-outline-variant/30 rounded-full shadow-lg px-2 py-2 items-center gap-2">
+<a class="flex items-center gap-2 bg-secondary-container text-on-secondary-container rounded-full px-6 py-3 hover:opacity-90 transition-all" href="home.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-bold font-label-bold" data-i18n="nav_home">Home</span>
+</a>
+<a class="flex items-center gap-2 text-on-surface-variant px-6 py-3 hover:bg-surface-container rounded-full transition-all" href="checker.html">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="text-label-bold font-label-bold" data-i18n="nav_checker">Checker</span>
+</a>
+<a class="flex items-center gap-2 text-on-surface-variant px-6 py-3 hover:bg-surface-container rounded-full transition-all" href="checker.html">
+<span class="material-symbols-outlined">school</span>
+<span class="text-label-bold font-label-bold" data-i18n="nav_education">Education</span>
+</a>
+<a class="flex items-center gap-2 text-on-surface-variant px-6 py-3 hover:bg-surface-container rounded-full transition-all" href="profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-bold font-label-bold" data-i18n="nav_profile">Profile</span>
+</a>
+</nav>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  fetch('/api/stats')
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      if (data && data.success) {
+        var el = document.getElementById('reports-today');
+        if (el) el.textContent = data.stats.reportsToday + '+';
+      }
+    })
+    .catch(function () {});
+});
+</script>
+</body></html>

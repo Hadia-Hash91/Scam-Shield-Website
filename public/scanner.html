@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Scam Result</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&amp;family=IBM+Plex+Sans:wght@600&amp;family=Noto+Sans+Arabic:wght@400&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-container": "#8b837d",
+                        "risk-low": "#10B981",
+                        "outline-variant": "#c5c6ca",
+                        "surface-container": "#f1eded",
+                        "on-error-container": "#93000a",
+                        "surface": "#fcf8f8",
+                        "primary": "#000101",
+                        "primary-container": "#1a1c1e",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dfe3e7",
+                        "on-surface-variant": "#44474a",
+                        "error": "#ba1a1a",
+                        "risk-suspicious": "#F59E0B",
+                        "secondary-container": "#dce0e4",
+                        "surface-tint": "#5d5e61",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#cfc5be",
+                        "on-primary-fixed-variant": "#454749",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "on-tertiary-fixed": "#201b17",
+                        "risk-critical": "#991B1B",
+                        "surface-bright": "#fcf8f8",
+                        "primary-fixed": "#e2e2e5",
+                        "on-surface": "#1c1b1b",
+                        "inverse-on-surface": "#f4f0ef",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#ebe7e7",
+                        "on-primary-fixed": "#1a1c1e",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "tertiary-fixed": "#ebe0da",
+                        "background": "#fcf8f8",
+                        "on-secondary-fixed": "#171c1f",
+                        "outline": "#75777a",
+                        "tertiary": "#010100",
+                        "risk-high": "#EF4444",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#43474b",
+                        "secondary": "#5a5f62",
+                        "secondary-fixed-dim": "#c3c7cb",
+                        "on-primary-container": "#838486",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#5e6367",
+                        "inverse-primary": "#c6c6c9",
+                        "tertiary-container": "#201b17",
+                        "primary-fixed-dim": "#c6c6c9",
+                        "surface-accent": "#FFD29D"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "stack-lg": "40px",
+                        "container-margin": "20px",
+                        "stack-sm": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans"],
+                        "urdu-body": ["Noto Sans Arabic"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #fcf8f8;
+            color: #1c1b1b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-[80px]">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-md text-primary dark:text-on-surface flex justify-between items-center w-full px-container-margin py-3 docked full-width top-0 z-40 sticky">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-on-surface" data-icon="security" data-weight="fill">security</span>
+<h1 class="text-headline-md font-headline-md font-bold text-primary dark:text-on-surface tracking-tight">ScamShield PK</h1>
+</div>
+<div>
+<button class="lang-toggle text-label-bold font-label-bold text-primary hover:opacity-80 transition-transform duration-150 active:scale-95" data-i18n-lang>اردو</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-[1140px] mx-auto px-container-margin pt-stack-md pb-stack-lg flex flex-col gap-stack-lg">
+<!-- Back Action -->
+<div>
+<button onclick="location.href='checker.html'" class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors py-2">
+<span class="material-symbols-outlined">arrow_back</span>
+<span class="text-label-bold font-label-bold" data-i18n="back_to_scanner">Back to Scanner</span>
+</button>
+</div>
+<!-- Risk Badge (Hero Component) -->
+<section class="flex flex-col items-center justify-center bg-surface-container rounded-xl p-stack-lg shadow-[0_4px_20px_rgba(0,1,1,0.04)] text-center relative overflow-hidden" id="risk-hero">
+<div class="absolute inset-0 bg-gradient-to-b from-risk-high/10 to-transparent pointer-events-none" id="hero-glow"></div>
+<div class="w-24 h-24 rounded-full bg-risk-high/10 flex items-center justify-center mb-4 relative z-10" id="hero-icon-circle">
+<span class="material-symbols-outlined text-risk-high text-[48px]" style="font-variation-settings: 'FILL' 1;" id="hero-icon">warning</span>
+</div>
+<h2 class="text-display-lg-mobile font-display-lg-mobile text-risk-high mb-2 relative z-10" id="hero-level">High Risk</h2>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-md font-body-md mb-4 relative z-10">
+<span class="font-bold text-on-surface" id="hero-score">78</span><span class="text-on-surface-variant/50">/100</span>
+</div>
+<p class="text-headline-md font-headline-md text-on-surface mt-2 max-w-md relative z-10" id="hero-title">Possible Bank Impersonation Scam</p>
+</section>
+<!-- Bento Grid Layout for Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left Column: Reasons & Evidence -->
+<div class="col-span-1 md:col-span-7 flex flex-col gap-gutter">
+<!-- Reasons Card -->
+<section class="bg-surface rounded-xl p-stack-md shadow-[0_4px_20px_rgba(0,1,1,0.04)] border border-surface-container-high">
+<div class="flex items-center gap-3 mb-stack-sm border-b border-surface-container-high pb-4">
+<span class="material-symbols-outlined text-on-surface-variant">fact_check</span>
+<h3 class="text-headline-md font-headline-md text-on-surface" data-i18n="why_suspicious">Why it's suspicious</h3>
+</div>
+<ul class="flex flex-col gap-4 mt-4" id="reasons-list">
+</ul>
+</section>
+<!-- Input Evidence (Contextual) -->
+<section class="bg-surface rounded-xl p-stack-md shadow-[0_4px_20px_rgba(0,1,1,0.04)] border border-surface-container-high">
+<h3 class="text-body-lg font-body-lg font-bold text-on-surface mb-3" data-i18n="scanned_content">Scanned Content</h3>
+<div class="bg-surface-container-low p-4 rounded-lg font-mono text-sm text-on-surface-variant overflow-x-auto border border-outline-variant/30" id="scanned-content"></div>
+</section>
+</div>
+<!-- Right Column: Actions -->
+<div class="col-span-1 md:col-span-5 flex flex-col gap-gutter">
+<!-- Action Checklist Card -->
+<section class="bg-primary-container text-on-primary-container rounded-xl p-stack-md shadow-lg relative overflow-hidden">
+<div class="flex items-center gap-3 mb-stack-sm">
+<span class="material-symbols-outlined text-surface-accent">shield_person</span>
+<h3 class="text-headline-md font-headline-md text-on-primary font-bold" data-i18n="recommended_actions">Recommended Actions</h3>
+</div>
+<ol class="flex flex-col gap-4 mt-4 relative z-10" id="actions-list">
+</ol>
+</section>
+<!-- Primary CTAs -->
+<div class="flex flex-col gap-3 mt-2">
+<button onclick="location.href='report.html'" class="w-full bg-primary text-on-primary text-label-bold font-label-bold rounded-lg min-h-[56px] flex items-center justify-center gap-2 hover:bg-inverse-surface transition-colors shadow-md active:scale-95">
+<span class="material-symbols-outlined">report</span>
+<span data-i18n="report_this_scam">Report this scam</span>
+                    </button>
+<button onclick="location.href='checker.html?tab=message'" class="w-full bg-transparent border-2 border-outline-variant text-primary text-label-bold font-label-bold rounded-lg min-h-[56px] flex items-center justify-center gap-2 hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined">school</span>
+<span data-i18n="learn_bank_scams">Learn about bank scams</span>
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+var scanData = null;
+
+function localize(text) {
+  var obj = text;
+  if (obj && typeof obj === 'object') {
+    return I18n.lang === 'ur' ? (obj.ur || obj.en) : (obj.en || obj.ur);
+  }
+  return obj;
+}
+
+var LEVEL_META = {
+  critical: { labelKey: 'risk_critical', color: '#991B1B', bg: 'rgba(153,27,27,0.1)', icon: 'warning', bgClass: 'bg-risk-critical' },
+  high: { labelKey: 'risk_high', color: '#EF4444', bg: 'rgba(239,68,68,0.1)', icon: 'warning', bgClass: 'bg-risk-high' },
+  suspicious: { labelKey: 'risk_suspicious', color: '#F59E0B', bg: 'rgba(245,158,11,0.12)', icon: 'priority_high', bgClass: 'bg-risk-suspicious' },
+  low: { labelKey: 'risk_low', color: '#10B981', bg: 'rgba(16,185,129,0.1)', icon: 'verified_user', bgClass: 'bg-risk-low' }
+};
+
+function render() {
+  if (!scanData) return;
+  var meta = LEVEL_META[scanData.level] || LEVEL_META.suspicious;
+
+  document.getElementById('hero-glow').style.background = 'linear-gradient(to bottom, ' + meta.bg + ', transparent)';
+  document.getElementById('hero-icon-circle').style.backgroundColor = meta.bg;
+  var icon = document.getElementById('hero-icon');
+  icon.textContent = meta.icon;
+  icon.style.color = meta.color;
+  document.getElementById('hero-level').textContent = I18n.t(meta.labelKey);
+  document.getElementById('hero-level').style.color = meta.color;
+  document.getElementById('hero-score').textContent = scanData.score;
+  document.getElementById('hero-title').textContent = localize({ en: scanData.title_en, ur: scanData.title_ur });
+
+  var reasonsEl = document.getElementById('reasons-list');
+  reasonsEl.innerHTML = '';
+  (scanData.reasons || []).forEach(function (r) {
+    var rmeta = LEVEL_META[r.severity] || LEVEL_META.suspicious;
+    var li = document.createElement('li');
+    li.className = 'flex items-start gap-4 p-3 rounded-lg';
+    li.style.backgroundColor = rmeta.bg;
+    li.style.border = '1px solid ' + rmeta.color + '33';
+    var badge = document.createElement('span');
+    badge.className = 'material-symbols-outlined mt-1';
+    badge.textContent = rmeta.icon;
+    badge.style.color = rmeta.color;
+    var div = document.createElement('div');
+    var title = document.createElement('span');
+    title.className = 'block text-body-lg font-body-lg font-bold text-on-surface';
+    title.textContent = localize({ en: r.title_en, ur: r.title_ur });
+    var desc = document.createElement('span');
+    desc.className = 'block text-body-md font-body-md text-on-surface-variant mt-1';
+    desc.textContent = localize({ en: r.desc_en, ur: r.desc_ur });
+    div.appendChild(title);
+    div.appendChild(desc);
+    li.appendChild(badge);
+    li.appendChild(div);
+    reasonsEl.appendChild(li);
+  });
+
+  document.getElementById('scanned-content').textContent = scanData.content || '';
+
+  var actionsEl = document.getElementById('actions-list');
+  actionsEl.innerHTML = '';
+  (scanData.actions || []).forEach(function (a, i) {
+    var li = document.createElement('li');
+    li.className = 'flex items-start gap-3';
+    var num = document.createElement('div');
+    num.className = 'w-8 h-8 rounded-full bg-surface-accent/20 text-surface-accent flex items-center justify-center flex-shrink-0 font-bold';
+    num.textContent = i + 1;
+    var p = document.createElement('p');
+    p.className = 'text-body-lg font-body-lg text-on-primary-container mt-1';
+    p.textContent = localize(a);
+    li.appendChild(num);
+    li.appendChild(p);
+    actionsEl.appendChild(li);
+  });
+}
+
+window.addEventListener('DOMContentLoaded', function () {
+  try {
+    scanData = JSON.parse(sessionStorage.getItem('scamCheckResult'));
+  } catch (e) {
+    scanData = null;
+  }
+  if (!scanData) {
+    window.location.href = 'checker.html';
+    return;
+  }
+  render();
+});
+
+document.addEventListener('i18n:changed', function () {
+  render();
+});
+</script>
+</body></html>

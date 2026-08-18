@@ -1,0 +1,91 @@
+{
+  "users": [],
+  "reports": [
+    {
+      "id": "r1",
+      "number": "03001234567",
+      "category": "bank",
+      "description": "Calls claiming my bank account is blocked and asking for OTP.",
+      "info": [
+        "otp"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-15T13:52:11.164Z"
+    },
+    {
+      "id": "r2",
+      "number": "03112345678",
+      "category": "lottery",
+      "description": "SMS says I won a prize and must pay a processing fee to claim it.",
+      "info": [
+        "money"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-15T12:52:11.164Z"
+    },
+    {
+      "id": "r3",
+      "number": "03223456789",
+      "category": "job",
+      "description": "WhatsApp job offer asking for registration fee and CNIC copy.",
+      "info": [
+        "cnic",
+        "money"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-15T11:52:11.164Z"
+    },
+    {
+      "id": "r4",
+      "number": "03334567890",
+      "category": "courier",
+      "description": "Parcel delivery scam, asking to pay customs charges on WhatsApp.",
+      "info": [
+        "money"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-15T09:52:11.164Z"
+    },
+    {
+      "id": "r5",
+      "number": "03445678901",
+      "category": "other",
+      "description": "Unknown number asking for bank details for a \"refund\".",
+      "info": [
+        "bank"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-14T14:52:11.164Z"
+    },
+    {
+      "id": "r6",
+      "number": "www.pay-verify.top",
+      "category": "bank",
+      "description": "Fake bank login page asking for credentials.",
+      "info": [
+        "otp",
+        "bank"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-13T14:52:11.164Z"
+    },
+    {
+      "id": "r7",
+      "number": "03335555555",
+      "category": "lottery",
+      "description": "Claimed I won an international lottery I never entered.",
+      "info": [
+        "otp"
+      ],
+      "evidence": null,
+      "status": "pending",
+      "createdAt": "2026-08-12T14:52:11.164Z"
+    }
+  ]
+}

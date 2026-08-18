@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Report a Scam</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=IBM+Plex+Sans:wght@600&amp;family=Be+Vietnam+Pro:wght@400&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-container": "#8b837d",
+                        "risk-low": "#10B981",
+                        "outline-variant": "#c5c6ca",
+                        "surface-container": "#f1eded",
+                        "on-error-container": "#93000a",
+                        "surface": "#fcf8f8",
+                        "primary": "#000101",
+                        "primary-container": "#1a1c1e",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dfe3e7",
+                        "on-surface-variant": "#44474a",
+                        "error": "#ba1a1a",
+                        "risk-suspicious": "#F59E0B",
+                        "secondary-container": "#dce0e4",
+                        "surface-tint": "#5d5e61",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#cfc5be",
+                        "on-primary-fixed-variant": "#454749",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "on-tertiary-fixed": "#201b17",
+                        "risk-critical": "#991B1B",
+                        "surface-bright": "#fcf8f8",
+                        "primary-fixed": "#e2e2e5",
+                        "on-surface": "#1c1b1b",
+                        "inverse-on-surface": "#f4f0ef",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#ebe7e7",
+                        "on-primary-fixed": "#1a1c1e",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "tertiary-fixed": "#ebe0da",
+                        "background": "#fcf8f8",
+                        "on-secondary-fixed": "#171c1f",
+                        "outline": "#75777a",
+                        "tertiary": "#010100",
+                        "risk-high": "#EF4444",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#43474b",
+                        "secondary": "#5a5f62",
+                        "secondary-fixed-dim": "#c3c7cb",
+                        "on-primary-container": "#838486",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#5e6367",
+                        "inverse-primary": "#c6c6c9",
+                        "tertiary-container": "#201b17",
+                        "primary-fixed-dim": "#c6c6c9",
+                        "surface-accent": "#FFD29D"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "stack-lg": "40px",
+                        "container-margin": "20px",
+                        "stack-sm": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans"],
+                        "urdu-body": ["Noto Sans Arabic"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container docked full-width top-0 bg-surface/80 backdrop-blur-md sticky z-40">
+<div class="flex justify-between items-center w-full px-container-margin py-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-on-surface" style="font-variation-settings: 'FILL' 1;">security</span>
+<h1 class="text-headline-md font-headline-md font-bold text-primary dark:text-on-surface tracking-tight">ScamShield PK</h1>
+</div>
+<div class="flex items-center gap-3">
+<a href="profile.html" data-user-link class="hidden items-center gap-2 hover:opacity-80 transition-opacity">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-bold font-label-bold" data-user-initials>?</span>
+<span class="text-label-bold font-label-bold text-primary dark:text-on-surface hidden sm:inline max-w-[140px] truncate" data-user-name>User</span>
+</a>
+<a href="login.html" data-anon-hidden class="text-label-bold font-label-bold text-primary dark:text-on-surface hover:opacity-80 transition-opacity" data-i18n="login_btn">Login</a>
+<button class="lang-toggle text-label-bold font-label-bold text-primary dark:text-on-surface hover:opacity-80 transition-opacity" data-i18n-lang>اردو</button>
+</div>
+</div>
+</header>
+<!-- Main Content (Form) -->
+<main class="flex-grow px-container-margin py-stack-md flex flex-col items-center w-full">
+<div class="w-full max-w-[600px] flex flex-col gap-stack-lg relative">
+<!-- Decorative Background Element -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-surface-accent rounded-full blur-3xl opacity-30 -z-10 pointer-events-none"></div>
+<div class="text-center">
+<h2 class="text-display-lg-mobile font-display-lg-mobile text-primary mb-2" data-i18n="report_title">Report a Scam</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant" data-i18n="report_subtitle">Protect others by reporting suspicious activity.</p>
+</div>
+<div class="hidden bg-error-container text-on-error-container text-body-md font-body-md rounded-lg px-4 py-3 mb-4" id="report-error"></div>
+<!-- Form Container -->
+<form class="bg-surface-container-lowest rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] p-stack-md border border-outline-variant/30 flex flex-col gap-stack-md relative z-10" id="scam-report-form">
+<!-- Progress Indicator -->
+<div class="flex justify-between items-center mb-4 relative">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-variant -z-10"></div>
+<div class="absolute top-1/2 left-0 w-1/4 h-0.5 bg-primary -z-10 transition-all duration-300" id="progress-bar"></div>
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-bold font-label-bold z-10 step-indicator active">1</div>
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center text-label-bold font-label-bold z-10 step-indicator">2</div>
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center text-label-bold font-label-bold z-10 step-indicator">3</div>
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center text-label-bold font-label-bold z-10 step-indicator">4</div>
+</div>
+<!-- Step 1: Input -->
+<div class="form-step active flex flex-col gap-stack-sm" id="step-1">
+<label class="text-body-lg font-body-lg font-semibold text-primary" for="suspicious-input" data-i18n="step_input_label">Suspicious Number or Link (URL)</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute end-3 top-1/2 transform -translate-y-1/2 text-on-surface-variant">link</span>
+<input class="w-full h-touch-target rounded-lg border-outline-variant bg-surface ps-4 pe-12 text-body-md focus:border-primary focus:ring-primary rtl:text-right" id="suspicious-input" data-i18n-placeholder="step_input_placeholder" placeholder="+92 300 1234567 or www.example.com" type="text"/>
+</div>
+<p class="text-sm text-on-surface-variant mt-1" data-i18n="step_input_hint">Enter the number or website that scammed you.</p>
+</div>
+<!-- Step 2: Category (Initially Hidden) -->
+<div class="form-step hidden flex flex-col gap-stack-sm" id="step-2">
+<label class="text-body-lg font-body-lg font-semibold text-primary" data-i18n="step_category_label">What kind of scam was it?</label>
+<div class="flex flex-wrap gap-2">
+<button class="category-chip px-4 py-2 rounded-full border border-outline-variant text-body-md text-on-surface hover:bg-surface-variant/50 transition-colors bg-surface" data-value="bank" type="button"><span data-i18n="cat_bank">Bank / Financial</span></button>
+<button class="category-chip px-4 py-2 rounded-full border border-outline-variant text-body-md text-on-surface hover:bg-surface-variant/50 transition-colors bg-surface" data-value="job" type="button"><span data-i18n="cat_job">Job / Employment</span></button>
+<button class="category-chip px-4 py-2 rounded-full border border-outline-variant text-body-md text-on-surface hover:bg-surface-variant/50 transition-colors bg-surface" data-value="lottery" type="button"><span data-i18n="cat_lottery">Prize / Lottery</span></button>
+<button class="category-chip px-4 py-2 rounded-full border border-outline-variant text-body-md text-on-surface hover:bg-surface-variant/50 transition-colors bg-surface" data-value="courier" type="button"><span data-i18n="cat_courier">Courier / Parcel</span></button>
+<button class="category-chip px-4 py-2 rounded-full border border-outline-variant text-body-md text-on-surface hover:bg-surface-variant/50 transition-colors bg-surface" data-value="other" type="button"><span data-i18n="cat_other">Other</span></button>
+</div>
+</div>
+<!-- Step 3: Description & Checkboxes (Initially Hidden) -->
+<div class="form-step hidden flex flex-col gap-stack-md" id="step-3">
+<div class="flex flex-col gap-stack-sm">
+<label class="text-body-lg font-body-lg font-semibold text-primary" for="description" data-i18n="step_desc_label">What happened? (short description)</label>
+<textarea class="w-full rounded-lg border-outline-variant bg-surface p-3 text-body-md focus:border-primary focus:ring-primary resize-none" id="description" data-i18n-placeholder="step_desc_placeholder" placeholder="What did they say or ask for?" rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<label class="text-body-lg font-body-lg font-semibold text-primary" data-i18n="step_info_label">What information did they ask for?</label>
+<div class="grid grid-cols-2 gap-3">
+<label class="flex items-center gap-2 cursor-pointer p-2 rounded hover:bg-surface-container-low transition-colors">
+<input class="rounded text-primary focus:ring-primary h-5 w-5 border-outline-variant info-check" type="checkbox" value="otp"/>
+<span class="text-body-md" data-i18n="info_otp">OTP / PIN code</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer p-2 rounded hover:bg-surface-container-low transition-colors">
+<input class="rounded text-primary focus:ring-primary h-5 w-5 border-outline-variant info-check" type="checkbox" value="cnic"/>
+<span class="text-body-md" data-i18n="info_cnic">CNIC (National ID)</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer p-2 rounded hover:bg-surface-container-low transition-colors">
+<input class="rounded text-primary focus:ring-primary h-5 w-5 border-outline-variant info-check" type="checkbox" value="money"/>
+<span class="text-body-md" data-i18n="info_money">Asked to send money</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer p-2 rounded hover:bg-surface-container-low transition-colors">
+<input class="rounded text-primary focus:ring-primary h-5 w-5 border-outline-variant info-check" type="checkbox" value="bank"/>
+<span class="text-body-md" data-i18n="info_bank">Bank details</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Step 4: Evidence (Initially Hidden) -->
+<div class="form-step hidden flex flex-col gap-stack-md" id="step-4">
+<div class="flex flex-col gap-stack-sm">
+<label class="text-body-lg font-body-lg font-semibold text-primary" data-i18n="step_evidence_label">Evidence (optional)</label>
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-stack-md flex flex-col items-center justify-center bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer text-center group" id="evidence-drop" onclick="document.getElementById('evidence-input').click()">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-2">cloud_upload</span>
+<span class="text-body-md font-semibold text-primary" id="evidence-label" data-i18n="evidence_upload">Upload a screenshot</span>
+<span class="text-sm text-on-surface-variant mt-1" data-i18n="evidence_format">JPEG, PNG (Max 5MB)</span>
+<input accept="image/*" class="hidden" id="evidence-input" onchange="onEvidenceSelected()" type="file"/>
+</div>
+</div>
+<!-- Privacy Warning -->
+<div class="bg-error-container/30 border border-error/20 rounded-lg p-3 flex gap-3 items-start">
+<span class="material-symbols-outlined text-error mt-0.5">warning</span>
+<p class="text-sm text-on-surface-variant">
+<strong class="text-error font-semibold" data-i18n="privacy_warning_title">Important warning:</strong> <span data-i18n="privacy_warning_text">Please do not upload images containing your passwords, full credit card numbers, or extremely sensitive personal information.</span>
+                        </p>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex gap-3 mt-4 pt-4 border-t border-outline-variant/30">
+<button class="hidden flex-1 h-touch-target rounded-lg border-2 border-primary text-primary font-label-bold text-label-bold hover:bg-primary/5 transition-colors flex items-center justify-center gap-2" id="btn-back" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+<span data-i18n="btn_back">Back</span>
+                    </button>
+<button class="flex-1 h-touch-target rounded-lg bg-primary text-on-primary font-label-bold text-label-bold hover:bg-primary/90 transition-colors shadow-md flex items-center justify-center gap-2" id="btn-next" type="button">
+<span data-i18n="btn_next">Next</span>
+                        <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+<button class="hidden flex-1 h-touch-target rounded-lg bg-risk-suspicious text-on-primary font-label-bold text-label-bold hover:bg-risk-suspicious/90 transition-colors shadow-md flex items-center justify-center gap-2" id="btn-submit" type="submit">
+<span data-i18n="btn_submit">Submit Report</span>
+                        <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</form>
+<!-- Success Mockup (Hidden by default) -->
+<div class="hidden bg-surface-container-lowest rounded-xl shadow-lg p-stack-lg border border-outline-variant/30 flex flex-col items-center text-center gap-stack-md absolute inset-0 z-20 h-fit my-auto glass-panel" id="success-message">
+<div class="w-20 h-20 rounded-full bg-risk-low/20 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-4xl text-risk-low" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h3 class="text-display-lg-mobile font-display-lg-mobile text-primary" data-i18n="success_title">Report Submitted</h3>
+<p class="text-body-lg text-on-surface-variant" data-i18n="success_text">Your report is being reviewed. Thank you for helping keep the community safe.</p>
+<button class="w-full h-touch-target mt-4 rounded-lg bg-primary text-on-primary font-label-bold text-label-bold hover:bg-primary/90 transition-colors" onclick="location.href='home.html'" type="button">
+<span data-i18n="success_home">Back to Home</span>
+                </button>
+</div>
+</div>
+</main>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var steps = document.querySelectorAll('.form-step');
+            var indicators = document.querySelectorAll('.step-indicator');
+            var progressBar = document.getElementById('progress-bar');
+            var btnNext = document.getElementById('btn-next');
+            var btnBack = document.getElementById('btn-back');
+            var btnSubmit = document.getElementById('btn-submit');
+            var form = document.getElementById('scam-report-form');
+            var successMsg = document.getElementById('success-message');
+            var categoryChips = document.querySelectorAll('.category-chip');
+            var errorBox = document.getElementById('report-error');
+
+            var currentStep = 0;
+            var selectedCategory = '';
+
+            function updateUI() {
+                steps.forEach(function (step, index) {
+                    if (index === currentStep) {
+                        step.classList.remove('hidden');
+                        step.style.opacity = '0';
+                        setTimeout(function () { step.style.transition = 'opacity 0.3s ease'; step.style.opacity = '1'; }, 10);
+                    } else {
+                        step.classList.add('hidden');
+                    }
+                });
+
+                indicators.forEach(function (ind, index) {
+                    if (index <= currentStep) {
+                        ind.classList.remove('bg-surface-variant', 'text-on-surface-variant');
+                        ind.classList.add('bg-primary', 'text-on-primary');
+                    } else {
+                        ind.classList.add('bg-surface-variant', 'text-on-surface-variant');
+                        ind.classList.remove('bg-primary', 'text-on-primary');
+                    }
+                });
+
+                var progressWidths = ['25%', '50%', '75%', '100%'];
+                progressBar.style.width = progressWidths[currentStep];
+
+                if (currentStep === 0) {
+                    btnBack.classList.add('hidden');
+                } else {
+                    btnBack.classList.remove('hidden');
+                }
+
+                if (currentStep === steps.length - 1) {
+                    btnNext.classList.add('hidden');
+                    btnSubmit.classList.remove('hidden');
+                } else {
+                    btnNext.classList.remove('hidden');
+                    btnSubmit.classList.add('hidden');
+                }
+            }
+
+            btnNext.addEventListener('click', function () {
+                errorBox.classList.add('hidden');
+                if (currentStep === 0) {
+                    var val = document.getElementById('suspicious-input').value.trim();
+                    if (!val) {
+                        errorBox.textContent = I18n.t('report_error');
+                        errorBox.classList.remove('hidden');
+                        return;
+                    }
+                }
+                if (currentStep < steps.length - 1) {
+                    currentStep++;
+                    updateUI();
+                }
+            });
+
+            btnBack.addEventListener('click', function () {
+                if (currentStep > 0) {
+                    currentStep--;
+                    updateUI();
+                }
+            });
+
+            categoryChips.forEach(function (chip) {
+                chip.addEventListener('click', function () {
+                    categoryChips.forEach(function (c) {
+                        c.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+                        c.classList.add('bg-surface', 'text-on-surface', 'border-outline-variant');
+                    });
+                    this.classList.remove('bg-surface', 'text-on-surface', 'border-outline-variant');
+                    this.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+                    selectedCategory = this.getAttribute('data-value');
+                });
+            });
+
+            form.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                errorBox.classList.add('hidden');
+
+                var number = document.getElementById('suspicious-input').value.trim();
+                if (!number) {
+                    errorBox.textContent = I18n.t('report_error');
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                var info = [];
+                document.querySelectorAll('.info-check:checked').forEach(function (c) { info.push(c.value); });
+
+                var fd = new FormData();
+                fd.append('number', number);
+                fd.append('category', selectedCategory);
+                fd.append('description', document.getElementById('description').value.trim());
+                info.forEach(function (i) { fd.append('info', i); });
+                var currentUser = getUser();
+                if (currentUser && currentUser.email) fd.append('reportedBy', currentUser.email);
+                var evidenceInput = document.getElementById('evidence-input');
+                if (evidenceInput.files && evidenceInput.files[0]) fd.append('evidence', evidenceInput.files[0]);
+
+                btnSubmit.disabled = true;
+                btnSubmit.querySelector('span').textContent = I18n.t('submitting');
+                try {
+                    await api('/api/reports', { method: 'POST', body: fd });
+                    form.style.opacity = '0';
+                    form.style.pointerEvents = 'none';
+                    setTimeout(function () {
+                        successMsg.classList.remove('hidden');
+                        successMsg.style.transform = 'scale(0.95)';
+                        successMsg.style.opacity = '0';
+                        setTimeout(function () {
+                            successMsg.style.transition = 'all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                            successMsg.style.transform = 'scale(1)';
+                            successMsg.style.opacity = '1';
+                        }, 50);
+                    }, 300);
+                } catch (err) {
+                    errorBox.textContent = err.message || I18n.t('general_error');
+                    errorBox.classList.remove('hidden');
+                } finally {
+                    btnSubmit.disabled = false;
+                    btnSubmit.querySelector('span').textContent = I18n.t('btn_submit');
+                }
+            });
+        });
+
+        function onEvidenceSelected() {
+            var input = document.getElementById('evidence-input');
+            var label = document.getElementById('evidence-label');
+            if (input.files && input.files[0]) {
+                label.textContent = input.files[0].name + ' ✓';
+            }
+        }
+    </script>
+</body></html>

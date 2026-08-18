@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Scam Checker</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-container": "#8b837d",
+                        "risk-low": "#10B981",
+                        "outline-variant": "#c5c6ca",
+                        "surface-container": "#f1eded",
+                        "on-error-container": "#93000a",
+                        "surface": "#fcf8f8",
+                        "primary": "#000101",
+                        "primary-container": "#1a1c1e",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dfe3e7",
+                        "on-surface-variant": "#44474a",
+                        "error": "#ba1a1a",
+                        "risk-suspicious": "#F59E0B",
+                        "secondary-container": "#dce0e4",
+                        "surface-tint": "#5d5e61",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#cfc5be",
+                        "on-primary-fixed-variant": "#454749",
+                        "on-tertiary-fixed-variant": "#4c4641",
+                        "on-tertiary-fixed": "#201b17",
+                        "risk-critical": "#991B1B",
+                        "surface-bright": "#fcf8f8",
+                        "primary-fixed": "#e2e2e5",
+                        "on-surface": "#1c1b1b",
+                        "inverse-on-surface": "#f4f0ef",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-high": "#ebe7e7",
+                        "on-primary-fixed": "#1a1c1e",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ddd9d9",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "tertiary-fixed": "#ebe0da",
+                        "background": "#fcf8f8",
+                        "on-secondary-fixed": "#171c1f",
+                        "outline": "#75777a",
+                        "tertiary": "#010100",
+                        "risk-high": "#EF4444",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#43474b",
+                        "secondary": "#5a5f62",
+                        "secondary-fixed-dim": "#c3c7cb",
+                        "on-primary-container": "#838486",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#5e6367",
+                        "inverse-primary": "#c6c6c9",
+                        "tertiary-container": "#201b17",
+                        "primary-fixed-dim": "#c6c6c9",
+                        "surface-accent": "#FFD29D"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "stack-lg": "40px",
+                        "container-margin": "20px",
+                        "stack-sm": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans"],
+                        "urdu-body": ["Noto Sans Arabic"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "urdu-body": ["20px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+        .organic-shape { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-[72px] pb-[96px] md:pb-0 md:pt-[72px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md flex justify-between items-center px-container-margin py-3 hidden md:flex">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[28px]" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="text-headline-md font-headline-md font-bold text-primary tracking-tight">ScamShield PK</span>
+</div>
+<nav class="flex gap-6 items-center">
+<a class="text-on-surface-variant text-label-bold font-label-bold hover:opacity-80 flex flex-col items-center" href="home.html">
+<span class="material-symbols-outlined mb-1">home</span>
+<span data-i18n="nav_home">Home</span>
+             </a>
+<a class="text-primary font-bold text-label-bold font-label-bold hover:opacity-80 flex flex-col items-center" href="checker.html">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span data-i18n="nav_checker">Checker</span>
+             </a>
+<a class="text-on-surface-variant text-label-bold font-label-bold hover:opacity-80 flex flex-col items-center" href="checker.html">
+<span class="material-symbols-outlined mb-1">school</span>
+<span data-i18n="nav_education">Education</span>
+             </a>
+<a class="text-on-surface-variant text-label-bold font-label-bold hover:opacity-80 flex flex-col items-center" href="profile.html">
+<span class="material-symbols-outlined mb-1">person</span>
+<span data-i18n="nav_profile">Profile</span>
+             </a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="profile.html" data-user-link class="hidden items-center gap-2 hover:opacity-80 transition-opacity">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-bold font-label-bold" data-user-initials>?</span>
+<span class="text-label-bold font-label-bold text-primary hidden lg:inline max-w-[120px] truncate" data-user-name>User</span>
+</a>
+<a href="login.html" data-anon-hidden class="text-label-bold font-label-bold text-primary hover:opacity-80 transition-opacity" data-i18n="login_btn">Login</a>
+<button class="lang-toggle text-label-bold font-label-bold text-primary hover:opacity-80 px-4 py-2 rounded-full border border-outline-variant" data-i18n-lang>
+            اردو
+        </button>
+</div>
+</header>
+<!-- Mobile TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md flex justify-between items-center px-container-margin py-3 md:hidden">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="text-headline-md font-headline-md font-bold text-primary tracking-tight text-xl">ScamShield PK</span>
+</div>
+<div class="flex items-center gap-3">
+<a href="profile.html" data-user-link class="hidden hover:opacity-80 transition-opacity">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-bold font-label-bold" data-user-initials>?</span>
+</a>
+<a href="login.html" data-anon-hidden class="text-label-bold font-label-bold text-primary hover:opacity-80 transition-opacity text-sm" data-i18n="login_btn">Login</a>
+<button class="lang-toggle text-label-bold font-label-bold text-primary hover:opacity-80 px-3 py-1.5 rounded-full border border-outline-variant text-sm" data-i18n-lang>
+            اردو
+        </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow container mx-auto px-container-margin max-w-[1140px] flex flex-col">
+<!-- Header Section -->
+<div class="mt-stack-md mb-stack-lg text-center">
+<h1 class="text-display-lg-mobile md:text-display-lg text-primary mb-2" data-i18n="checker_heading">Suspicious? Let's Check.</h1>
+<p class="text-body-md md:text-body-lg text-on-surface-variant max-w-2xl mx-auto" data-i18n="checker_subtitle">Select what you want to verify below. We'll analyze it against our database of known scams in Pakistan.</p>
+</div>
+<div class="hidden bg-error-container text-on-error-container text-body-md font-body-md rounded-lg px-4 py-3 max-w-3xl mx-auto mb-4 w-full" id="checker-error"></div>
+<!-- Segmented Control / Tabs -->
+<div class="relative w-full max-w-3xl mx-auto mb-stack-lg">
+<div class="flex overflow-x-auto hide-scrollbar bg-surface-container rounded-full p-1 shadow-inner gap-1 relative z-10">
+<!-- Tab: Phone Number (Active) -->
+<button class="flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold transition-all duration-300 bg-primary text-on-primary shadow-md" id="tab-phone" onclick="switchTab('phone')">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span class="hidden sm:inline" data-i18n="tab_phone">Phone</span>
+</button>
+<!-- Tab: Message -->
+<button class="flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold text-on-surface-variant hover:bg-surface-variant/50 transition-all duration-300" id="tab-message" onclick="switchTab('message')">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="hidden sm:inline" data-i18n="tab_message">Message</span>
+</button>
+<!-- Tab: Screenshot -->
+<button class="flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold text-on-surface-variant hover:bg-surface-variant/50 transition-all duration-300" id="tab-screenshot" onclick="switchTab('screenshot')">
+<span class="material-symbols-outlined text-[20px]">image</span>
+<span class="hidden sm:inline" data-i18n="tab_screenshot">Screenshot</span>
+</button>
+<!-- Tab: URL -->
+<button class="flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold text-on-surface-variant hover:bg-surface-variant/50 transition-all duration-300" id="tab-url" onclick="switchTab('url')">
+<span class="material-symbols-outlined text-[20px]">link</span>
+<span class="hidden sm:inline" data-i18n="tab_url">Link</span>
+</button>
+</div>
+</div>
+<!-- Content Area - Glassmorphism Card -->
+<div class="relative w-full max-w-3xl mx-auto flex-grow flex flex-col">
+<!-- Decorative background elements -->
+<div class="absolute -top-10 -left-10 w-48 h-48 bg-surface-accent/20 rounded-full blur-3xl z-0"></div>
+<div class="absolute -bottom-10 -right-10 w-64 h-64 bg-risk-low/10 rounded-full blur-3xl z-0"></div>
+<div class="glass-panel border border-outline-variant/30 rounded-[32px] p-6 md:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.04)] relative z-10 flex-grow flex flex-col justify-center min-h-[400px]">
+<!-- View: Phone Number (Active by default) -->
+<div class="flex flex-col items-center w-full animate-fade-in" id="view-phone">
+<div class="w-20 h-20 bg-primary-container/5 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[40px]">dialpad</span>
+</div>
+<h2 class="text-headline-md font-headline-md text-primary mb-6 text-center" data-i18n="phone_title">Verify a Caller or Sender</h2>
+<div class="w-full max-w-md relative mb-8">
+<div class="flex items-center border-2 border-outline-variant focus-within:border-primary rounded-xl overflow-hidden transition-colors bg-surface h-[64px]">
+<!-- Flag Prefix -->
+<div class="flex items-center gap-2 px-4 border-r border-outline-variant bg-surface-container-low h-full">
+<div class="w-6 h-4 bg-green-700 relative overflow-hidden rounded-[2px] flex items-center justify-center">
+<div class="w-1.5 h-full bg-white absolute left-0"></div>
+<span class="text-white text-[8px] ml-1">☾</span>
+</div>
+<span class="text-body-md font-bold text-primary">+92</span>
+</div>
+<input autocomplete="off" class="flex-grow h-full px-4 text-body-lg text-primary placeholder-on-surface-variant/50 focus:outline-none bg-transparent border-none ring-0" data-i18n-placeholder="phone_placeholder" id="phone-input" placeholder="3XX XXXXXXX" type="tel"/>
+</div>
+</div>
+<button onclick="runCheck('phone')" class="w-full max-w-md bg-primary text-on-primary h-[56px] rounded-xl text-label-bold font-label-bold hover:opacity-90 active:scale-[0.98] transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2" id="btn-phone">
+<span class="material-symbols-outlined">search</span>
+<span data-i18n="phone_check_btn">Check Number</span>
+                    </button>
+<p class="text-sm text-on-surface-variant mt-6 text-center flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span data-i18n="private_note">Your search is private and secure.</span>
+                    </p>
+</div>
+<!-- View: Message (Hidden initially) -->
+<div class="hidden flex-col items-center w-full" id="view-message">
+<div class="w-20 h-20 bg-primary-container/5 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-[40px]">forum</span>
+</div>
+<h2 class="text-headline-md font-headline-md text-primary mb-4 text-center" data-i18n="message_title">Analyze a Message</h2>
+<p class="text-body-md text-on-surface-variant text-center mb-6 max-w-md" data-i18n="message_subtitle">Paste suspicious SMS, WhatsApp, or email text here to detect urgent language or common scam phrases.</p>
+<div class="w-full max-w-lg mb-6">
+<textarea class="w-full border-2 border-outline-variant focus:border-primary rounded-xl p-4 text-body-md text-primary placeholder-on-surface-variant/50 bg-surface resize-none transition-colors" data-i18n-placeholder="message_placeholder" id="message-input" placeholder="Paste the suspicious message here..." rows="5"></textarea>
+</div>
+<button onclick="runCheck('message')" class="w-full max-w-lg bg-primary text-on-primary h-[56px] rounded-xl text-label-bold font-label-bold hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2" id="btn-message">
+<span class="material-symbols-outlined">analytics</span>
+<span data-i18n="message_analyze_btn">Analyze Text</span>
+                    </button>
+</div>
+<!-- View: Screenshot (Hidden initially) -->
+<div class="hidden flex-col items-center w-full" id="view-screenshot">
+<h2 class="text-headline-md font-headline-md text-primary mb-2 text-center" data-i18n="screenshot_title">Upload Screenshot</h2>
+<p class="text-body-md text-on-surface-variant text-center mb-6" data-i18n="screenshot_subtitle">We'll scan the image for known scam patterns.</p>
+<div class="w-full max-w-md border-2 border-dashed border-outline-variant hover:border-primary rounded-2xl p-10 flex flex-col items-center justify-center bg-surface-container-low/50 cursor-pointer transition-colors group mb-6" id="screenshot-drop" onclick="document.getElementById('screenshot-input').click()">
+<div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[32px]">add_photo_alternate</span>
+</div>
+<span class="text-label-bold font-label-bold text-primary mb-1" id="screenshot-label" data-i18n="screenshot_upload">Tap to upload chat screenshot</span>
+<span class="text-sm text-on-surface-variant" data-i18n="screenshot_format">JPG, PNG up to 5MB</span>
+<input accept="image/*" class="hidden" id="screenshot-input" onchange="onScreenshotSelected()" type="file"/>
+</div>
+<div class="flex items-start gap-3 bg-risk-suspicious/10 p-4 rounded-xl max-w-md w-full border border-risk-suspicious/20">
+<span class="material-symbols-outlined text-risk-suspicious text-[20px] mt-0.5" style="font-variation-settings: 'FILL' 1;">warning</span>
+<p class="text-sm text-on-surface font-medium leading-relaxed">
+<strong data-i18n="screenshot_warning_title">Privacy Warning:</strong> <span data-i18n="screenshot_warning_text">Do not upload screenshots containing personal passwords, OTPs, bank PINs, or sensitive private photos.</span>
+                        </p>
+</div>
+<button onclick="runScreenshot()" class="w-full max-w-md bg-primary text-on-primary h-[56px] rounded-xl text-label-bold font-label-bold hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2 mt-6" id="btn-screenshot">
+<span class="material-symbols-outlined">image_search</span>
+<span data-i18n="screenshot_check_btn">Analyze Screenshot</span>
+                    </button>
+</div>
+<!-- View: URL (Hidden initially) -->
+<div class="hidden flex-col items-center w-full" id="view-url">
+<div class="w-20 h-20 bg-primary-container/5 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[40px]">public</span>
+</div>
+<h2 class="text-headline-md font-headline-md text-primary mb-6 text-center" data-i18n="url_title">Check a Web Link</h2>
+<div class="w-full max-w-md relative mb-8">
+<div class="flex items-center border-2 border-outline-variant focus-within:border-primary rounded-xl overflow-hidden transition-colors bg-surface h-[64px] px-4 gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">link</span>
+<input class="flex-grow h-full text-body-lg text-primary placeholder-on-surface-variant/50 focus:outline-none bg-transparent border-none ring-0" data-i18n-placeholder="url_placeholder" id="url-input" placeholder="https://example.com/login..." type="url"/>
+</div>
+</div>
+<button onclick="runCheck('url')" class="w-full max-w-md bg-primary text-on-primary h-[56px] rounded-xl text-label-bold font-label-bold hover:opacity-90 active:scale-[0.98] transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2" id="btn-url">
+<span class="material-symbols-outlined">policy</span>
+<span data-i18n="url_scan_btn">Scan Link</span>
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface/90 backdrop-blur-lg border-t border-outline-variant shadow-lg md:hidden">
+<div class="flex justify-around items-center px-4 pb-4 pt-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 rounded-lg transition-colors" href="home.html">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="text-label-bold font-label-bold text-[10px]" data-i18n="nav_home">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-6 py-1.5 active:scale-90 transition-all duration-200" href="checker.html">
+<span class="material-symbols-outlined mb-0.5" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="text-label-bold font-label-bold text-[11px]" data-i18n="nav_checker">Checker</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 rounded-lg transition-colors" href="checker.html">
+<span class="material-symbols-outlined mb-1">school</span>
+<span class="text-label-bold font-label-bold text-[10px]" data-i18n="nav_education">Education</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-variant/50 rounded-lg transition-colors" href="profile.html">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="text-label-bold font-label-bold text-[10px]" data-i18n="nav_profile">Profile</span>
+</a>
+</div>
+</nav>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+<script>
+var currentTab = 'phone';
+var selectedFile = null;
+
+function switchTab(tabName) {
+    currentTab = tabName;
+    var tabs = ['phone', 'message', 'screenshot', 'url'];
+    tabs.forEach(function (t) {
+        var tabEl = document.getElementById('tab-' + t);
+        var viewEl = document.getElementById('view-' + t);
+        if (tabEl) {
+            tabEl.className = "flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold text-on-surface-variant hover:bg-surface-variant/50 transition-all duration-300";
+        }
+        if (viewEl) {
+            viewEl.style.display = 'none';
+            viewEl.classList.remove('flex');
+        }
+    });
+    var activeTab = document.getElementById('tab-' + tabName);
+    var activeView = document.getElementById('view-' + tabName);
+    if (activeTab) {
+        activeTab.className = "flex-1 min-w-[100px] py-3 px-4 rounded-full flex items-center justify-center gap-2 text-label-bold font-label-bold transition-all duration-300 bg-primary text-on-primary shadow-md";
+    }
+    if (activeView) {
+        activeView.style.display = 'flex';
+        activeView.style.opacity = '0';
+        activeView.style.transform = 'translateY(10px)';
+        activeView.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+        setTimeout(function () {
+            activeView.style.opacity = '1';
+            activeView.style.transform = 'translateY(0)';
+        }, 10);
+    }
+}
+
+function showError(msg) {
+    var box = document.getElementById('checker-error');
+    box.textContent = msg;
+    box.classList.remove('hidden');
+}
+
+function setButtonBusy(id, busy) {
+    var btn = document.getElementById('btn-' + id);
+    if (!btn) return;
+    btn.disabled = busy;
+    if (busy) {
+        btn._label = btn.innerHTML;
+        btn.innerHTML = '<span class="material-symbols-outlined animate-spin">progress_activity</span> ' + I18n.t('checking');
+    } else {
+        btn.innerHTML = btn._label || btn.innerHTML;
+    }
+}
+
+function onScreenshotSelected() {
+    var input = document.getElementById('screenshot-input');
+    selectedFile = input.files[0];
+    if (selectedFile) {
+        var label = document.getElementById('screenshot-label');
+        label.textContent = selectedFile.name + ' ✓';
+    }
+}
+
+function gotoResult(data) {
+    sessionStorage.setItem('scamCheckResult', JSON.stringify(data));
+    window.location.href = 'scanner.html';
+}
+
+async function runCheck(type) {
+    var value = '';
+    if (type === 'phone') value = document.getElementById('phone-input').value.trim();
+    else if (type === 'message') value = document.getElementById('message-input').value.trim();
+    else if (type === 'url') value = document.getElementById('url-input').value.trim();
+
+    if (!value) {
+        showError(I18n.t('checker_error'));
+        return;
+    }
+
+    setButtonBusy(type, true);
+    try {
+        var data = await api('/api/check', { method: 'POST', body: { type: type, value: value } });
+        gotoResult(data);
+    } catch (err) {
+        showError(err.message || I18n.t('general_error'));
+    } finally {
+        setButtonBusy(type, false);
+    }
+}
+
+async function runScreenshot() {
+    if (!selectedFile) {
+        showError(I18n.t('checker_error'));
+        return;
+    }
+    setButtonBusy('screenshot', true);
+    try {
+        var fd = new FormData();
+        fd.append('file', selectedFile);
+        var data = await api('/api/check/screenshot', { method: 'POST', body: fd });
+        gotoResult(data);
+    } catch (err) {
+        showError(err.message || I18n.t('general_error'));
+    } finally {
+        setButtonBusy('screenshot', false);
+    }
+}
+
+window.addEventListener('DOMContentLoaded', function () {
+    var params = new URLSearchParams(window.location.search);
+    var tab = params.get('tab');
+    if (tab && ['phone', 'message', 'screenshot', 'url'].indexOf(tab) !== -1) {
+        switchTab(tab);
+    }
+});
+</script>
+</body></html>

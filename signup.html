@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScamShield PK - Sign Up</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #fcf8f8;
+    color: #1c1b1b;
+    padding: 24px;
+  }
+  .card {
+    max-width: 440px;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e5e2e1;
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 20px 40px -15px rgba(0,0,0,0.08);
+  }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p { color: #44474a; line-height: 1.6; margin: 8px 0 16px; }
+  code {
+    background: #f1eded;
+    border: 1px solid #e5e2e1;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-family: Consolas, monospace;
+  }
+  .btn {
+    display: inline-block;
+    background: #000101;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 8px;
+  }
+  .btn:hover { opacity: 0.88; }
+  .warn {
+    background: #ffdad6;
+    color: #93000a;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="warn">This is a leftover empty file and is <b>not</b> the real signup page.</div>
+  <h1>Start ScamShield PK</h1>
+  <p>
+    The app is served by its built-in web server. Open a terminal in the app folder
+    and run <code>npm start</code>, then visit
+    <a href="http://localhost:3000/signup.html">http://localhost:3000</a>.
+  </p>
+  <a class="btn" href="http://localhost:3000/signup.html" onclick="if (!window.location.protocol.startsWith('http')) { window.location.href = 'public/signup.html'; return false; }">Go to Sign Up</a>
+  <p style="font-size:13px; margin-top:16px;">Opening the HTML files directly (file://) will not work — the app needs the Node.js server.</p>
+</div>
+</body>
+</html>
